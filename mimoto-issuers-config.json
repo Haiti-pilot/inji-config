@@ -20,7 +20,7 @@
       ],
       "protocol": "OpenId4VCI",
       "client_id": "${mimoto.oidc.partner.clientid}",
-      "client_alias": "mpartner-default-mimotooidc",
+      "client_alias": "mpartner-certify-oidc",
       "scopes_supported": [
         "mosip_identity_vc_ldp"
       ],
